@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechInsights - IT Knowledge Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#"><i class="fas fa-laptop-code"></i> TechInsights</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#certificates" class="nav-link">Certificates</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#interview" class="nav-link">Interview Q&A</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#tutorials" class="nav-link">Tutorials</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Advance Your IT Career</h1>
+            <p>Explore certifications, interview questions, and tutorials to boost your tech skills</p>
+            <div class="hero-buttons">
+                <a href="#certificates" class="btn-primary">Browse Certificates</a>
+                <a href="#interview" class="btn-secondary">Interview Prep</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card">
+                <i class="fas fa-certificate"></i>
+                <h3>AWS Certified</h3>
+                <p>Cloud Computing</p>
+            </div>
+            <div class="floating-card">
+                <i class="fas fa-code"></i>
+                <h3>Full Stack</h3>
+                <p>Web Development</p>
+            </div>
+            <div class="floating-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Security+</h3>
+                <p>Cyber Security</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section">
+        <div class="container">
+            <h2 class="section-title">Popular IT Certifications</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Data Science</h3>
+                    <p>Advanced analytics and machine learning certification</p>
+                    <a href="https://www.simplilearn.com/data-science-free-course-for-beginners-skillup?tag=data%20science" class="card-link">Explore Resources <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Web Development</h3>
+                    <p>Building intelligent web applications with AI integration</p>
+                    <a href="https://www.simplilearn.com/free-ai-for-web-development-course-skillup?tag=web%20development" class="card-link">Explore Resources <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Certificate in Ethical Hacking Basics</h3>
+                    <p>Advanced cybersecurity and penetration testing certification</p>
+                    <a href="https://www.simplilearn.com/ethical-hacking-course-free-beginners-skillup?tag=ethical%20hacking" class="card-link">Explore Resources <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interview Questions Section -->
+    <section id="interview" class="section dark-section">
+        <div class="container">
+            <h2 class="section-title">Technical Interview Preparation</h2>
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="web">Web Development</button>
+                    <button class="tab-btn" data-tab="cloud">Cloud Computing</button>
+                    <button class="tab-btn" data-tab="security">Cyber Security</button>
+                    <button class="tab-btn" data-tab="data">Data Science</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div class="tab-pane active" id="web">
+                        <h3>Web Development Questions</h3>
+                        <div class="question-list">
+                            <div class="question-item">
+                                <h4>Frontend Development</h4>
+                                <p>Common questions about HTML, CSS, and JavaScript</p>
+                                <a href="https://www.simplilearn.com/tutorials/programming-tutorial/front-end-developer-interview-questions" class="card-link">View Questions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            <div class="question-item">
+                                <h4>React.js</h4>
+                                <p>Interview questions for React developers</p>
+                                <a href="#" class="card-link">View Questions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            <div class="question-item">
+                                <h4>Node.js</h4>
+                                <p>Backend JavaScript interview questions</p>
+                                <a href="#" class="card-link">View Questions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="cloud">
+                        <h3>Cloud Computing Questions</h3>
+                        <div class="question-list">
+                            <div class="question-item">
+                                <h4>AWS</h4>
+                                <p>Amazon Web Services interview questions</p>
+                                <a href="#" class="card-link">View Questions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            <div class="question-item">
+                                <h4>Azure</h4>
+                                <p>Microsoft Azure interview questions</p>
+                                <a href="#" class="card-link">View Questions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                            <div class="question-item">
+                                <h4>Google Cloud</h4>
+                                <p>GCP interview questions</p>
+                                <a href="#" class="card-link">View Questions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="security">
+                        <h3>Cyber Security Questions</h3>
+                        <p>Content for cyber security questions will appear here.</p>
+                    </div>
+                    
+                    <div class="tab-pane" id="data">
+                        <h3>Data Science Questions</h3>
+                        <p>Content for data science questions will appear here.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section id="tutorials" class="section">
+        <div class="container">
+            <h2 class="section-title">Latest Tutorials & Guides</h2>
+            <div class="blog-container">
+                <article class="blog-card">
+                    <div class="blog-img"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Programming</span>
+                        <h3>Python Fundamentals</h3>
+                        <p>Master the basics of Python programming from variables to functions and beyond.</p>
+                        <a href="https://youtube.com/playlist?list=PLu0W_9lII9agwh1XjRt242xIpHhPT2llg&si=9q6KnA5CdPbeJNwP" class="blog-link">Learn Tutorial <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-img"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Web Development</span>
+                        <h3>AI-Powered Web Development</h3>
+                        <p>Learn how to integrate AI capabilities into your web applications.</p>
+                        <a href="https://youtu.be/k2DSi1zGEc8?si=UN-uBZwEMs2cOoAa" class="blog-link">Learn Tutorial <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-img"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Data Structures</span>
+                        <h3>Data Structures with Python</h3>
+                        <p>Implement essential data structures using Python programming language.</p>
+                        <a href="https://youtu.be/f9Aje_cN_CY?si=0bokgTgAL-rVDXYq" class="blog-link">Learn Tutorial <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TechInsights</h3>
+                    <p>Your go-to resource for IT certifications, interview preparation, and technology tutorials.</p>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/rishikesh-katta/"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Rishikatta2007"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#certificates">Certifications</a></li>
+                        <li><a href="#interview">Interview Prep</a></li>
+                        <li><a href="#tutorials">Tutorials</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechInsights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
